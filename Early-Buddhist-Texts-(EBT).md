@@ -1,0 +1,11 @@
+- the Dīgha Nikāya, the collection of long (Pāḷi: dīgha) discourses
+- the Majjhima Nikāya, the collection of middle-length (majjhima) discourses
+- the Samyutta Nikāya, the collection of thematically linked (samyutta) discourses
+- the Anguttara Nikāya, the "gradual collection" (discourses grouped by content enumerations)
+- these books from the Khuddaka Nikāya:
+  - Dhammapada 
+  - Udana
+  - Itivuttaka 
+  - Suttanipata 
+  - Theragatha
+  - Therigatha
