@@ -6,5 +6,6 @@
 - a meditation tracker
 - a trained parser that you can use to analyze pali text
 - a pali language learning app
-- a donation portal for Forest Tradition projects
+- a donation/volunteering portal for monasteries, retreat centers & hermitages
 - short films
+- an urban retreat center
