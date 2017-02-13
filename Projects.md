@@ -8,4 +8,4 @@
 - a pali language learning app
 - a donation/volunteering portal for monasteries, retreat centers & hermitages
 - short films
-- an urban retreat center
+- an urban retreat center (franchise model)
